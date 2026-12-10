@@ -48,3 +48,4 @@ RSS reader for Plasma Mobile
 %{_datadir}/icons/hicolor/scalable/apps/alligator.svg
 %{_datadir}/metainfo/org.kde.alligator.appdata.xml
 %{_datadir}/qlogging-categories6/alligator.categories
+%{_datadir}/config.kcfg/alligatorsettings.kcfg
